@@ -431,9 +431,9 @@ scripts/         the challenge validator, copied verbatim
 
 ## Use of AI assistants
 
-The code in this repository was written with the help of Claude (Anthropic) under human 
-direction. The method design, the data sources and the submitted content are Samuel Paik-
-Heintz's responsibility.
+The code in this repository was written with the help of Claude (Anthropic) under The 
+method design, the data sources and the submitted content are Samuel Paik-Heintz's 
+responsibility.
 
 ## License
 
